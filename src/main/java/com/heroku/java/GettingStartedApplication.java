@@ -40,6 +40,8 @@ public class GettingStartedApplication {
             }
 
             model.put("records", output);
+
+            System.out.println("Tyler Fernandez");
             return "database";
 
         } catch (Throwable t) {
